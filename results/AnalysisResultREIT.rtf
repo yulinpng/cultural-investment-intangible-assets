@@ -1,0 +1,51 @@
+{\rtf1\ansi\ansicpg1252\cocoartf1671\cocoasubrtf600
+{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\froman\fcharset0 Times-Italic;}
+{\colortbl;\red255\green255\blue255;\red49\green47\blue65;}
+{\*\expandedcolortbl;;\cssrgb\c25098\c24706\c32549;}
+\margl1440\margr1440\vieww17680\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sl280\partightenfactor0
+
+\f0\fs24 \cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2  OLS Regression Results                            \
+==============================================================================\
+Dep. Variable:                  d_rev   R-squared:                       0.418\
+Model:                            OLS   Adj. R-squared:                  0.079\
+Method:                 Least Squares   F-statistic:                     1.472\
+Date:                Mon, 03 Nov 2025   Prob (F-statistic):              0.265\
+Time:                        18:44:25   Log-Likelihood:                 30.567\
+No. Observations:                  20   AIC:                            -45.13\
+Df Residuals:                      12   BIC:                            -37.17\
+Df Model:                           7                                         \
+Covariance Type:                  HC3                                         \
+==================================================================================\
+                     coef    std err          z      P>|z|      [0.025      0.975]\
+----------------------------------------------------------------------------------\
+Intercept         -1.0892      1.623     -0.671      0.502      -4.270       2.092\
+C(firm)[T.EQR]     0.2398      0.346      0.692      0.489      -0.439       0.919\
+C(firm)[T.MAC]     0.2130      0.373      0.571      0.568      -0.518       0.944\
+C(firm)[T.SPG]     0.0692      0.178      0.389      0.697      -0.279       0.418\
+C(firm)[T.VNO]     0.5231      0.820      0.638      0.523      -1.084       2.130\
+d_EOI_10pp         0.0116      0.007      1.741      0.082      -0.001       0.025\
+w_index            0.0322      0.055      0.590      0.555      -0.075       0.139\
+ln_assets          0.0832      0.134      0.620      0.535      -0.180       0.347\
+==============================================================================\
+Omnibus:                       15.486   Durbin-Watson:                   3.034\
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               16.173\
+...\
+==============================================================================\
+\
+Notes:\
+[1] Standard Errors are heteroscedasticity robust (HC3)\
+\pard\pardeftab720\sl280\partightenfactor0
+
+\f1\i \cf2 Output is truncated. View as a {\field{\*\fldinst{HYPERLINK "command:cellOutput.enableScrolling?18733f13-7123-405b-88c1-a5034853b077"}}{\fldrslt \ul scrollable element}} or open in a {\field{\*\fldinst{HYPERLINK "command:workbench.action.openLargeOutput?18733f13-7123-405b-88c1-a5034853b077"}}{\fldrslt \ul text editor}}. Adjust cell output {\field{\*\fldinst{HYPERLINK "command:workbench.action.openSettings?%5B%22%40tag%3AnotebookOutputLayout%22%5D"}}{\fldrslt \ul settings}}...\
+\
+\
+\
+\pard\pardeftab720\sl280\partightenfactor0
+
+\f0\i0 \cf2 INTERPRETATION:\
+Coefficient on d_EOI_10pp = 0.0116  \uc0\u8594  a 10pp increase in EOI vs last year is associated with a 1.16% change in revenue, holding wellness and size constant (within-firm).
+\f1\i \
+}
