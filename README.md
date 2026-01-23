@@ -13,7 +13,7 @@ JEL Classification: M21, L25
 - `manuscript/`: PDF version of the paper.
 - `data/`: Processed datasets (`REITdata.csv`, NYC: `NYCdata.csv` `ny_gdp.csv` `ny_gdpCE.csv`).
 - `code/`: Analysis scripts (`REITanalysis.ipynb`, `NYCanalysis.ipynb`).
-- `figures/`: Visualizations (`REITchart.png`, `figure1_1.png`). ## Notes: converted from analysis & matplot results for better visualizations.
+- `figures/`: Visualizations (`REITchart.png`,`NYCchart.png`). notes: converted from analysis & matplot results for better graphics.
 - `results/`: Analysis results (`AnalysisResultREIT.rtf`, `AnalysisResultNYC5yr.rtf`,`AnalysisResultNYC.rtf`).
 
 
